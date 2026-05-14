@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hemocare Login</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color:#FFD1DC;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .login-container{
+            background:white;
+            padding:30px;
+            width:350px;
+            border-radius:12px;
+            box-shadow:0 0 15px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+
+        h2{
+            color:#FF1493;
+            margin-bottom:20px;
+        }
+
+        input{
+            width:90%;
+            padding:12px;
+            margin:10px 0;
+            border:1px solid #FF69B4;
+            border-radius:5px;
+            font-size:16px;
+        }
+
+        button{
+            width:95%;
+            padding:12px;
+            background:#FF1493;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        button:hover{
+            background:#FF69B4;
+        }
+
+        .password-box{
+            position:relative;
+        }
+
+        .eye{
+            position:absolute;
+            right:20px;
+            top:22px;
+            cursor:pointer;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="login-container">
+
+    <h2>Hemocare System Login</h2>
+
+    <form action="login.php" method="POST">
+
+        <input type="text"
+               name="username"
+               placeholder="Enter Username"
+               required>
+
+        <div class="password-box">
+
+            <input type="password"
+                   id="password"
+                   name="password"
+                   placeholder="Enter Password"
+                   required>
+
+            <span class="eye" onclick="togglePassword()">👁️</span>
+
+        </div>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+</div>
+
+<script>
+
+function togglePassword(){
+
+    let pass=document.getElementById("password");
+
+    if(pass.type==="password"){
+        pass.type="text";
+    }
+    else{
+        pass.type="password";
+    }
+}
+
+</script>
+
+</body>
+</html>
